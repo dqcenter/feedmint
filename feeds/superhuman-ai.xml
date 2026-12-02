@@ -7,7 +7,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>feedmint</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 12:02:57 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 12:02:57 +0000</lastBuildDate>
+    <item>
+      <title>Amodei &amp; Altman sound the alarm</title>
+      <link>https://www.superhuman.ai/p/amodei-altman-sound-the-alarm</link>
+      <description>ALSO: How to turn any data into charts and insights with ChatGPT</description>
+      <guid isPermaLink="true">https://www.superhuman.ai/p/amodei-altman-sound-the-alarm</guid>
+      <pubDate>Tue, 01 Dec 2026 12:02:57 +0000</pubDate>
+    </item>
     <item>
       <title>Jensen Huang heads to Congress this week</title>
       <link>https://www.superhuman.ai/p/jensen-huang-heads-to-congress-this-week</link>
@@ -70,13 +77,6 @@
       <description>Keep up with the latest AI news, trends, and tools in just 3 minutes a day. Join 1,500,000+ professionals.</description>
       <guid isPermaLink="true">https://www.superhuman.ai/p/sunday-special-pancreatic-cancer-wonder-drug-shows-promising-results</guid>
       <pubDate>Sun, 22 Nov 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Robotics Special: Tesla opens limited orders for the Cybercab</title>
-      <link>https://www.superhuman.ai/p/robotics-special-tesla-opens-limited-orders-for-the-cybercab</link>
-      <description>Keep up with the latest AI news, trends, and tools in just 3 minutes a day. Join 1,500,000+ professionals.</description>
-      <guid isPermaLink="true">https://www.superhuman.ai/p/robotics-special-tesla-opens-limited-orders-for-the-cybercab</guid>
-      <pubDate>Sat, 21 Nov 2026 14:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
