@@ -7,7 +7,21 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>feedmint</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 12:02:57 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 12:02:57 +0000</lastBuildDate>
+    <item>
+      <title>Sabi unveils Brain-LLM, a thought-reading model</title>
+      <link>https://www.superhuman.ai/p/sabi-unveils-brain-llm-a-thought-reading-model</link>
+      <description>ALSO: How to automate prospect replies the moment they arrive with Grok Bot</description>
+      <guid isPermaLink="true">https://www.superhuman.ai/p/sabi-unveils-brain-llm-a-thought-reading-model</guid>
+      <pubDate>Fri, 04 Dec 2026 12:02:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>Jensen Huang's hot seat isn't cooling down anytime soon</title>
+      <link>https://www.superhuman.ai/p/jensen-huang-s-hot-seat-isn-t-cooling-down-anytime-soon</link>
+      <description>ALSO: How to find and fix your biggest cloud and AI security risks</description>
+      <guid isPermaLink="true">https://www.superhuman.ai/p/jensen-huang-s-hot-seat-isn-t-cooling-down-anytime-soon</guid>
+      <pubDate>Thu, 03 Dec 2026 12:02:57 +0000</pubDate>
+    </item>
     <item>
       <title>Amazon surprises with a top model</title>
       <link>https://www.superhuman.ai/p/amazon-surprises-with-a-top-model</link>
@@ -63,20 +77,6 @@
       <description>ALSO: How to create a live team dashboard in ChatGPT</description>
       <guid isPermaLink="true">https://www.superhuman.ai/p/anthropic-lets-you-build-custom-mac-or-pc-apps-with-claude</guid>
       <pubDate>Wed, 25 Nov 2026 12:02:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>Jensen's back, while OpenAI matches AI experts with business owners</title>
-      <link>https://www.superhuman.ai/p/jensen-s-back-while-openai-matches-ai-experts-with-business-owners</link>
-      <description>ALSO: How to create assets for a social campaign using Adobe Firefly</description>
-      <guid isPermaLink="true">https://www.superhuman.ai/p/jensen-s-back-while-openai-matches-ai-experts-with-business-owners</guid>
-      <pubDate>Tue, 24 Nov 2026 12:02:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>AI solves one of math's hardest problems</title>
-      <link>https://www.superhuman.ai/p/ai-solves-one-of-math-s-hardest-problems</link>
-      <description>ALSO: How to create a 60-second KPI recap video for leadership with Claude</description>
-      <guid isPermaLink="true">https://www.superhuman.ai/p/ai-solves-one-of-math-s-hardest-problems</guid>
-      <pubDate>Mon, 23 Nov 2026 12:02:57 +0000</pubDate>
     </item>
   </channel>
 </rss>

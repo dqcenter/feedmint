@@ -7,7 +7,28 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>feedmint</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Hub 2.38.0: Continuing automations, account privacy toggle, and context quota indicator</title>
+      <link>https://antigravity.google/docs/changelog#rel-hub-2.38.0</link>
+      <description>This release lets scheduled automations continue in the same conversation, adds a Hide name and email toggle for screen-sharing, and enables the context and quota indicator setting on personal plans. It also adds built-in browser tab muting and per-site cookie controls, and includes 12 improvements and 22 fixes.</description>
+      <guid isPermaLink="false">antigravity-changelog-rel-hub-2.38.0</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Visual Studio 1.0.261130.0: Multiline chat pasting fixes, inline diff review updates, and keyboard navigation fixes.</title>
+      <link>https://antigravity.google/docs/changelog#rel-visual-studio-1.0.261130.0</link>
+      <description>Fixes keyboard navigation and multiline pasting in the chat input, and improves reliability when rejecting suggested edits in the editor.</description>
+      <guid isPermaLink="false">antigravity-changelog-rel-visual-studio-1.0.261130.0</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>VS Code 1.14.0: Download Logs for Support, chat link detection, Ctrl+Enter send option, subagent grouping, and conversation scrolling fixes</title>
+      <link>https://antigravity.google/docs/changelog#rel-vscode-1.14.0</link>
+      <description>Introduces aDownload Logs for Supportcommand, adds automatic link detection and an optional Ctrl+Enter send shortcut in chat, groups subagent launches, and resolves scrolling, queued message, inline diff, and rendering issues.</description>
+      <guid isPermaLink="false">antigravity-changelog-rel-vscode-1.14.0</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Hub 2.37.0: Model selector upgrade prompts and drag-in links and conversations</title>
       <link>https://antigravity.google/docs/changelog#rel-hub-2.37.0</link>

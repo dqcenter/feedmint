@@ -7,7 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>feedmint</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 24 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Autonomous Codebase Optimization with Antigravity &amp; Gemini</title>
+      <link>https://antigravity.google/blog/autonomous-codebase-optimization-with-teamwork</link>
+      <guid isPermaLink="true">https://antigravity.google/blog/autonomous-codebase-optimization-with-teamwork</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Bringing MCP Apps to Antigravity</title>
       <link>https://antigravity.google/blog/mcp-apps-in-antigravity</link>
@@ -49,12 +55,6 @@
       <link>https://antigravity.google/blog/antigravity-voice-mode</link>
       <guid isPermaLink="true">https://antigravity.google/blog/antigravity-voice-mode</guid>
       <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Modernizing 40-year-old scientific code with Gemini 4 Argon</title>
-      <link>https://antigravity.google/blog/modernizing-40-year-old-scientific-code-with-gemini-4-argon</link>
-      <guid isPermaLink="true">https://antigravity.google/blog/modernizing-40-year-old-scientific-code-with-gemini-4-argon</guid>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
