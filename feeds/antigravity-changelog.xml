@@ -7,11 +7,18 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>feedmint</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>IDE 2.10.0: Download Logs for Support, chat link detection, Ctrl+Enter send option, subagent grouping, and conversation scrolling fixes</title>
+      <link>https://antigravity.google/docs/changelog#rel-ide-2.10.0</link>
+      <description>This release introduces aDownload Logs for Supportcommand, adds automatic link detection and an optionalCtrl+Enter/Cmd+Entersend shortcut in chat, groups consecutive subagent launches, and resolves scrolling, queued message, inline diff, and rendering issues.</description>
+      <guid isPermaLink="false">antigravity-changelog-rel-ide-2.10.0</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Hub 2.38.0: Continuing automations, account privacy toggle, and context quota indicator</title>
       <link>https://antigravity.google/docs/changelog#rel-hub-2.38.0</link>
-      <description>This release lets scheduled automations continue in the same conversation, adds a Hide name and email toggle for screen-sharing, and enables the context and quota indicator setting on personal plans. It also adds built-in browser tab muting and per-site cookie controls, and includes 12 improvements and 22 fixes.</description>
+      <description>This release lets scheduled automations continue in the same conversation, adds a Hide name and email toggle for screen-sharing, and enables the context and quota indicator setting on personal plans. It also adds built-in browser tab muting and per-site cookie controls, and includes 12 improvements and 23 fixes.</description>
       <guid isPermaLink="false">antigravity-changelog-rel-hub-2.38.0</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
