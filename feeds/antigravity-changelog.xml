@@ -1922,7 +1922,7 @@
     <item>
       <title>IDE 1.15.6: Terminal Sandboxing</title>
       <link>https://antigravity.google/docs/changelog#rel-ide-1.15.6</link>
-      <description>MacOS users can now execute agent terminal commands withina sandboxto prevent damage to files outside the workspace.</description>
+      <description>macOS users can now execute agent terminal commands withina sandboxto prevent damage to files outside the workspace.</description>
       <guid isPermaLink="false">antigravity-changelog-rel-ide-1.15.6</guid>
       <pubDate>Fri, 23 Jan 2026 00:00:00 +0000</pubDate>
     </item>
