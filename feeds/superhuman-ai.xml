@@ -7,7 +7,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>feedmint</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 12:02:57 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 12:02:57 +0000</lastBuildDate>
+    <item>
+      <title>Google unveils Nano Banana 3, plus a dire warning from Microsoft</title>
+      <link>https://www.superhuman.ai/p/google-unveils-nano-banana-3-plus-a-dire-warning-from-microsoft</link>
+      <description>ALSO: How to reconcile your bank account from inside a Claude chat</description>
+      <guid isPermaLink="true">https://www.superhuman.ai/p/google-unveils-nano-banana-3-plus-a-dire-warning-from-microsoft</guid>
+      <pubDate>Wed, 09 Dec 2026 12:02:57 +0000</pubDate>
+    </item>
     <item>
       <title>SpaceXSI debuts Grok University with 21 total resources</title>
       <link>https://www.superhuman.ai/p/spacexsi-debuts-grok-university-with-21-total-resources</link>
@@ -70,13 +77,6 @@
       <description>ALSO: How to delegate full tasks to ChatGPT Work</description>
       <guid isPermaLink="true">https://www.superhuman.ai/p/jensen-huang-heads-to-congress-this-week</guid>
       <pubDate>Mon, 30 Nov 2026 12:02:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>Sunday Special: A material harder than diamonds</title>
-      <link>https://www.superhuman.ai/p/sunday-special-a-material-harder-than-diamonds</link>
-      <description>Keep up with the latest AI news, trends, and tools in just 3 minutes a day. Join 1,500,000+ professionals.</description>
-      <guid isPermaLink="true">https://www.superhuman.ai/p/sunday-special-a-material-harder-than-diamonds</guid>
-      <pubDate>Sun, 29 Nov 2026 14:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
