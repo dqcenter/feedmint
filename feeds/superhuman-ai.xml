@@ -7,7 +7,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>feedmint</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 12:02:57 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 12:02:57 +0000</lastBuildDate>
+    <item>
+      <title>Anthropic launches its own take on an App Store</title>
+      <link>https://www.superhuman.ai/p/anthropic-launches-its-own-take-on-an-app-store</link>
+      <description>ALSO: How to close the gaps in your audience understanding using synthetic data, built on human intelligence</description>
+      <guid isPermaLink="true">https://www.superhuman.ai/p/anthropic-launches-its-own-take-on-an-app-store</guid>
+      <pubDate>Thu, 10 Dec 2026 12:02:57 +0000</pubDate>
+    </item>
     <item>
       <title>Google unveils Nano Banana 3, plus a dire warning from Microsoft</title>
       <link>https://www.superhuman.ai/p/google-unveils-nano-banana-3-plus-a-dire-warning-from-microsoft</link>
@@ -70,13 +77,6 @@
       <description>ALSO: How to turn any data into charts and insights with ChatGPT</description>
       <guid isPermaLink="true">https://www.superhuman.ai/p/amodei-altman-sound-the-alarm</guid>
       <pubDate>Tue, 01 Dec 2026 12:02:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>Jensen Huang heads to Congress this week</title>
-      <link>https://www.superhuman.ai/p/jensen-huang-heads-to-congress-this-week</link>
-      <description>ALSO: How to delegate full tasks to ChatGPT Work</description>
-      <guid isPermaLink="true">https://www.superhuman.ai/p/jensen-huang-heads-to-congress-this-week</guid>
-      <pubDate>Mon, 30 Nov 2026 12:02:57 +0000</pubDate>
     </item>
   </channel>
 </rss>
