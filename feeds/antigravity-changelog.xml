@@ -7,7 +7,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>feedmint</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Eclipse 1.2.1: Dynamic toolbar theme contrast synchronization, improved navigation handling for web content</title>
+      <link>https://antigravity.google/docs/changelog#rel-eclipse-1.2.1</link>
+      <description>Introduces dynamic toolbar icon theme synchronization and resolves an issue where opening links in chat content could improperly navigate views.</description>
+      <guid isPermaLink="false">antigravity-changelog-rel-eclipse-1.2.1</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Hub 2.39.0: Conversation forking, personal Gemini API keys, redesigned sidebar, and consolidated permissions</title>
       <link>https://antigravity.google/docs/changelog#rel-hub-2.39.0</link>
