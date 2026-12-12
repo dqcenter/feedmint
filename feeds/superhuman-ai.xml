@@ -7,7 +7,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>feedmint</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 12:02:57 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 14:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Robotics Special: Eric Trump-backed robot startup implodes</title>
+      <link>https://www.superhuman.ai/p/robotics-special-eric-trump-backed-robot-startup-implodes</link>
+      <description>Keep up with the latest AI news, trends, and tools in just 3 minutes a day. Join 1,500,000+ professionals.</description>
+      <guid isPermaLink="true">https://www.superhuman.ai/p/robotics-special-eric-trump-backed-robot-startup-implodes</guid>
+      <pubDate>Sat, 12 Dec 2026 14:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Anthropic's proactive agent gets a broader rollout</title>
       <link>https://www.superhuman.ai/p/anthropic-s-proactive-agent-gets-a-broader-rollout</link>
@@ -70,13 +77,6 @@
       <description>ALSO: How to find and fix your biggest cloud and AI security risks</description>
       <guid isPermaLink="true">https://www.superhuman.ai/p/jensen-huang-s-hot-seat-isn-t-cooling-down-anytime-soon</guid>
       <pubDate>Thu, 03 Dec 2026 12:02:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>Amazon surprises with a top model</title>
-      <link>https://www.superhuman.ai/p/amazon-surprises-with-a-top-model</link>
-      <description>ALSO: How to send contracts for eSignature from a Claude chat (in seconds) with Lumin</description>
-      <guid isPermaLink="true">https://www.superhuman.ai/p/amazon-surprises-with-a-top-model</guid>
-      <pubDate>Wed, 02 Dec 2026 12:02:57 +0000</pubDate>
     </item>
   </channel>
 </rss>
