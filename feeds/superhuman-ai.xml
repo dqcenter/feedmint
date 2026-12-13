@@ -7,7 +7,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>feedmint</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 14:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 14:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Sunday Special: NASA’s Nancy Grace Roman Telescope returns first images</title>
+      <link>https://www.superhuman.ai/p/sunday-special-nasa-s-nancy-grace-roman-telescope-returns-first-images</link>
+      <description>Keep up with the latest AI news, trends, and tools in just 3 minutes a day. Join 1,500,000+ professionals.</description>
+      <guid isPermaLink="true">https://www.superhuman.ai/p/sunday-special-nasa-s-nancy-grace-roman-telescope-returns-first-images</guid>
+      <pubDate>Sun, 13 Dec 2026 14:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Robotics Special: Eric Trump-backed robot startup implodes</title>
       <link>https://www.superhuman.ai/p/robotics-special-eric-trump-backed-robot-startup-implodes</link>
@@ -70,13 +77,6 @@
       <description>ALSO: How to automate prospect replies the moment they arrive with Grok Bot</description>
       <guid isPermaLink="true">https://www.superhuman.ai/p/sabi-unveils-brain-llm-a-thought-reading-model</guid>
       <pubDate>Fri, 04 Dec 2026 12:02:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>Jensen Huang's hot seat isn't cooling down anytime soon</title>
-      <link>https://www.superhuman.ai/p/jensen-huang-s-hot-seat-isn-t-cooling-down-anytime-soon</link>
-      <description>ALSO: How to find and fix your biggest cloud and AI security risks</description>
-      <guid isPermaLink="true">https://www.superhuman.ai/p/jensen-huang-s-hot-seat-isn-t-cooling-down-anytime-soon</guid>
-      <pubDate>Thu, 03 Dec 2026 12:02:57 +0000</pubDate>
     </item>
   </channel>
 </rss>

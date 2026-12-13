@@ -39,7 +39,7 @@
     <item>
       <title>Hub 2.38.0: Continuing automations, account privacy toggle, and context quota indicator</title>
       <link>https://antigravity.google/docs/changelog#rel-hub-2.38.0</link>
-      <description>This release lets scheduled automations continue in the same conversation, adds a Hide name and email toggle for screen-sharing, and enables the context and quota indicator setting on personal plans. It also adds built-in browser tab muting and per-site cookie controls, and includes 12 improvements and 23 fixes.</description>
+      <description>This release lets scheduled automations continue in the same conversation, adds a Hide name and email toggle for screen-sharing, and enables the context and quota indicator setting on personal plans. It also adds built-in browser tab muting and per-site cookie controls, and includes 12 improvements and 22 fixes.</description>
       <guid isPermaLink="false">antigravity-changelog-rel-hub-2.38.0</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
