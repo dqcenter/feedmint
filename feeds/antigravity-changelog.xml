@@ -7,7 +7,28 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>feedmint</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Hub 2.40.1: Reduces excessive background disk writes.</title>
+      <link>https://antigravity.google/docs/changelog#rel-hub-2.40.1</link>
+      <description>This releases reduces background disk I/O during active sessions and long-running background commands.</description>
+      <guid isPermaLink="false">antigravity-changelog-rel-hub-2.40.1</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>CLI 1.5.30: Bundled Python fallback for MCP plugins, percentage context indicator, and security hardening</title>
+      <link>https://antigravity.google/docs/changelog#rel-cli-1.5.30</link>
+      <description>Antigravity CLI 1.5.30 adds automatic fallback to the bundled Python runtime for local MCP servers in official first-party and organization-managed plugins, updates the opt-inContext windowindicator to a rounded percentage aligned with the auto-compaction ceiling, enables live Google Cloud default-config fetching forAGY_ADC_AUTHsessions, updates the default MCPUser-Agenttoantigravity-client/&lt;version&gt;, and improves shell, browser MCP, andagy installsecurity alongside hook, ACP, and Remote Control fixes.</description>
+      <guid isPermaLink="false">antigravity-changelog-rel-cli-1.5.30</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>CLI 1.5.29: /difffile-path filters, transcript prompt copy, inline&lt;agent-embed&gt;rendering, and security hardening</title>
+      <link>https://antigravity.google/docs/changelog#rel-cli-1.5.29</link>
+      <description>Antigravity CLI 1.5.29 addsf:and-f:file-path filters to/diffsearch, acshortcut to copy the focused prompt in full-screen transcript mode, inline Markdown rendering for local HTML&lt;agent-embed&gt;widgets, andadditionalAllowedUnauthenticatedHTTPHostsfor pluginauth.json, tightensmcp_config.json,--json-schema,run_workflow, and Remote Control security, and fixesGEMINI_API_KEYFlash-Lite 404s,/usagedisplay, and permission and path-validation edge cases.</description>
+      <guid isPermaLink="false">antigravity-changelog-rel-cli-1.5.29</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Hub 2.40.0: Built-in browser tab mute toggle, scroll to top, and new partner plugins</title>
       <link>https://antigravity.google/docs/changelog#rel-hub-2.40.0</link>
@@ -23,11 +44,39 @@
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>CLI 1.5.28: agy loginandagy logout, OSC 9;4 progress indicators, and opt-inUsage Indicators</title>
+      <link>https://antigravity.google/docs/changelog#rel-cli-1.5.28</link>
+      <description>Antigravity CLI 1.5.28 addsagy loginandagy logoutsubcommands, OSC 9;4 terminal progress bar indicators, opt-inUsage Indicatorsin/config, dynamic Orchestrator model selection for enterprise and Google Cloud sessions, live/swarm boardsupport in--remote-agentsessions, and per-turn session forking inagy acp, alongsideagy plugin validatebundle warnings, MCP OAuth security improvements, and proxy, startup, and session fixes.</description>
+      <guid isPermaLink="false">antigravity-changelog-rel-cli-1.5.28</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>CLI 1.5.27: Multimodal ACP prompts, faster/plugin,/resume, and/diff, and security fixes</title>
+      <link>https://antigravity.google/docs/changelog#rel-cli-1.5.27</link>
+      <description>Antigravity CLI 1.5.27 adds multimodal audio, video, and PDF prompt support inagy acp, improves responsiveness in/plugin,/resume,/diff, and the Remote Control browser view, hardens local server access against shell commands and plugin sidecars, and fixes/themeadaptiveselection,PreToolUsehook enforcement, OAuth credential storage races, and Windowsfile://drive URIs.</description>
+      <guid isPermaLink="false">antigravity-changelog-rel-cli-1.5.27</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>CLI 1.5.26: Single-process ACP HTTP MCP, remote/credentialscommand, andrun_workflowconversation IDs</title>
+      <link>https://antigravity.google/docs/changelog#rel-cli-1.5.26</link>
+      <description>Antigravity CLI 1.5.26 adds HTTP MCP server support in single-processagy acp, the/credentialscommand and remote conversation search in--remote-agentsessions, and a read-onlyconversation_idproperty onrun_workflowagent()handles, switches client-configured ACP MCP servers to lazy loading by default, and fixes remote/pluginrouting, ACP credential isolation, model stream idle timeouts, and Remote Control daemon reconnection.</description>
+      <guid isPermaLink="false">antigravity-changelog-rel-cli-1.5.26</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Hub 2.39.0: Conversation forking, personal Gemini API keys, redesigned sidebar, and consolidated permissions</title>
       <link>https://antigravity.google/docs/changelog#rel-hub-2.39.0</link>
       <description>This release introduces local conversation forking, personal Gemini API key support, a redesigned left sidebar, Settings Search, and a consolidated Request Review permission preset. It also adds desktop tools for remote conversations, Agent Plugins 1.1.0 support, built-in browser Save Image, OpenTelemetry export, and enterprise MCP Store allowlists, and includes 23 improvements and 21 fixes.</description>
       <guid isPermaLink="false">antigravity-changelog-rel-hub-2.39.0</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>CLI 1.5.25: tmuxKitty graphics passthrough, remote project setup scripts, and ACPautoReviewmetadata</title>
+      <link>https://antigravity.google/docs/changelog#rel-cli-1.5.25</link>
+      <description>Antigravity CLI 1.5.25 adds opt-in Kitty graphics passthrough insidetmux, optional setup scripts for--remote-agentcloud projects, andautoReviewmetadata inagy acp, renamesCLI_GRAPHICStoAGY_CLI_GRAPHICS, updatesPreToolUsehook error handling, improves/themelive preview, SSH truecolor detection, andagy plugin validateMCP prefix checks, and fixes OS proxy fallback, token-file refreshes, and Remote Control keepalives.</description>
+      <guid isPermaLink="false">antigravity-changelog-rel-cli-1.5.25</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>IDE 2.10.0: Download Logs for Support, chat link detection, Ctrl+Enter send option, subagent grouping, and conversation scrolling fixes</title>
@@ -37,6 +86,20 @@
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>CLI 1.5.24: /themecommand, remote-agent voice dictation, and SSH startup improvements</title>
+      <link>https://antigravity.google/docs/changelog#rel-cli-1.5.24</link>
+      <description>Antigravity CLI 1.5.24 adds the/themeslash command, voice dictation in--remote-agentsessions, and Kitty graphics and truecolor support for the Rex terminal emulator, improves remote-agent command routing, SSH startup latency, customization budget truncation, and memory usage, and fixes sensitive-path protections and unexpected background conversation resumes.</description>
+      <guid isPermaLink="false">antigravity-changelog-rel-cli-1.5.24</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>CLI 1.5.23: Adaptive color scheme, ACPsession/fork, and remote-agent!bash mode</title>
+      <link>https://antigravity.google/docs/changelog#rel-cli-1.5.23</link>
+      <description>Antigravity CLI 1.5.23 adds theadaptivecolor scheme option, ACPsession/forksupport, and!bash mode in--remote-agentsessions, improvesagy plugin validatefor Agent Plugins 1.1.0 manifests and workspace rule frontmatter handling, and fixes full-screen scrolling,/btwexpansion, and/permissionssaving.</description>
+      <guid isPermaLink="false">antigravity-changelog-rel-cli-1.5.23</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Hub 2.38.0: Continuing automations, account privacy toggle, and context quota indicator</title>
       <link>https://antigravity.google/docs/changelog#rel-hub-2.38.0</link>
       <description>This release lets scheduled automations continue in the same conversation, adds a Hide name and email toggle for screen-sharing, and enables the context and quota indicator setting on personal plans. It also adds built-in browser tab muting and per-site cookie controls, and includes 12 improvements and 22 fixes.</description>
@@ -44,10 +107,24 @@
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>CLI 1.5.22: agy usagesubcommand, atomic multi-editedit_file, and long-conversation responsiveness</title>
+      <link>https://antigravity.google/docs/changelog#rel-cli-1.5.22</link>
+      <description>Antigravity CLI 1.5.22 adds theagy usagesubcommand, improvesedit_filewith atomic multi-edit support, improves Windows PowerShell 5.1 command execution and long-conversation responsiveness, and fixes SSH truecolor detection, full-screen scrolling, and/permissionslist rendering.</description>
+      <guid isPermaLink="false">antigravity-changelog-rel-cli-1.5.22</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Visual Studio 1.0.261130.0: Multiline chat pasting fixes, inline diff review updates, and keyboard navigation fixes.</title>
       <link>https://antigravity.google/docs/changelog#rel-visual-studio-1.0.261130.0</link>
       <description>Fixes keyboard navigation and multiline pasting in the chat input, and improves reliability when rejecting suggested edits in the editor.</description>
       <guid isPermaLink="false">antigravity-changelog-rel-visual-studio-1.0.261130.0</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>CLI 1.5.21: Mouse support in/diff,PostToolUseoverwriteResult, and faster startup and sign-in</title>
+      <link>https://antigravity.google/docs/changelog#rel-cli-1.5.21</link>
+      <description>Antigravity CLI 1.5.21 adds mouse support to/diffand full-screen file-edit diffs, addsoverwriteResultsupport forPostToolUsehooks, improves startup and sign-in latency and reliability, updates versioned skill directory discovery, and fixes prompt character handling, symlink resolution, and terminal hyperlinks.</description>
+      <guid isPermaLink="false">antigravity-changelog-rel-cli-1.5.21</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -65,6 +142,20 @@
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>CLI 1.5.20: Conversation compaction command, collapsible/configgroups, and custom model reasoning efforts</title>
+      <link>https://antigravity.google/docs/changelog#rel-cli-1.5.20</link>
+      <description>Antigravity CLI 1.5.20 addsagy conversations compactto shrink idle saved conversations, collapses multi-setting groups in/config, expands reasoning effort support for custom models, and fixesagy acpsession listing, headless unknown-conversation handling, and inline rendering redraws.</description>
+      <guid isPermaLink="false">antigravity-changelog-rel-cli-1.5.20</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>CLI 1.5.19: Conversation cleanup commands, full-screen transcript mode, and quick prompt rewind</title>
+      <link>https://antigravity.google/docs/changelog#rel-cli-1.5.19</link>
+      <description>Antigravity CLI 1.5.19 addsagy conversations listandagy conversations clean, full-screen transcript mode with search, and quickrprompt rewind, improves/rename, Gemini API key conversation search and auto-compaction, and long-conversation responsiveness, and fixes admin-removed permission rules andagy acptool call output updates.</description>
+      <guid isPermaLink="false">antigravity-changelog-rel-cli-1.5.19</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Hub 2.36.0: Floating composer in maximized panels, Auto mode edits, and voice context</title>
       <link>https://antigravity.google/docs/changelog#rel-hub-2.36.0</link>
       <description>This release adds a floating composer with live status inside maximized side panels, expands Auto mode to approve safe file edits outside your current project, and carries spoken context from ended voice calls into local conversations. It includes 13 improvements and 26 fixes.</description>
@@ -72,10 +163,24 @@
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>CLI 1.5.18: Fixes for corrupt image attachments, Windows cross-drive plugins,file:///permissions, and Remote Control rendering</title>
+      <link>https://antigravity.google/docs/changelog#rel-cli-1.5.18</link>
+      <description>Antigravity CLI 1.5.18 fixes corrupt or truncated image attachments, Windows plugin loading across drives, file permission checks onfile:///URIs, and Remote Control browser view issues affecting code copying, LaTeX math rendering, shell variables, and model quota loading.</description>
+      <guid isPermaLink="false">antigravity-changelog-rel-cli-1.5.18</guid>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>IDE 2.9.0: Keybinding scheme selector, standardized shortcuts, voice dictation, file attachments, and inline diff fixes</title>
       <link>https://antigravity.google/docs/changelog#rel-ide-2.9.0</link>
       <description>This release adds a keybinding scheme selector inShortcutssettings with standardized commands and shortcuts, microphone voice dictation in the Agent panel, and Explorer file attachment actions. It also resolves image download, inline diff, authentication, voice capture, and layout issues.</description>
       <guid isPermaLink="false">antigravity-changelog-rel-ide-2.9.0</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>CLI 1.5.17: Full-screen prompt mouse selection,run_commandtimeout wakeups, and OAuth refresh fixes</title>
+      <link>https://antigravity.google/docs/changelog#rel-cli-1.5.17</link>
+      <description>Antigravity CLI 1.5.17 adds mouse cursor placement and text selection in the full-screen prompt box, improves background shell command tracking,Orchestratormodel selection,/usagecountdown formatting, and MCP OAuthoffline_accessrequests, and fixes slash-commandTabcompletion, long-running turn OAuth refreshes, and Remote Control issues.</description>
+      <guid isPermaLink="false">antigravity-changelog-rel-cli-1.5.17</guid>
       <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
