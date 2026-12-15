@@ -27,8 +27,8 @@ auth, no API:
 https://raw.githubusercontent.com/dqcenter/feedmint/main/feeds/<slug>.xml
 ```
 
-For example, the Antigravity feed is at
-`https://raw.githubusercontent.com/dqcenter/feedmint/main/feeds/antigravity.xml`.
+For example, the Antigravity changelog feed is at
+`https://raw.githubusercontent.com/dqcenter/feedmint/main/feeds/antigravity-changelog.xml`.
 
 Current feeds:
 
@@ -138,8 +138,8 @@ python build.py
 
 - **discover** — reads `sources.yml` and builds the job matrix, so a new source
   needs no workflow edit.
-- **build** — one job per source (`fail-fast: false`); installs deps + Chromium,
-  runs `build.py --source <slug>`, uploads the feed as an artifact. A failed
+- **build** — one job per source (`fail-fast: false`); installs deps (and Chromium,
+  only for `tier: dynamic` sources), runs `build.py --source <slug>`, uploads the feed as an artifact. A failed
   source fails only its own job.
 - **commit** — collects the feeds that succeeded and makes a single commit, only
   if something changed. A failed source uploads nothing, so its last-good feed
