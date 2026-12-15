@@ -7,7 +7,21 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>feedmint</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Hub 2.41.0: Manual plan refresh, Overview browser launcher, and new partner plugins</title>
+      <link>https://antigravity.google/docs/changelog#rel-hub-2.41.0</link>
+      <description>This release adds manual plan and quota refresh across settings and menus, a built-in browser launcher in the Overview panel, and four new partner plugins in the Marketplace. It also enforces enterprise browser URL allowlists and adds Add to Chat quoting in inline widgets, and includes 13 improvements and 24 fixes.</description>
+      <guid isPermaLink="false">antigravity-changelog-rel-hub-2.41.0</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Hub 2.41.1: Reduced background disk writes</title>
+      <link>https://antigravity.google/docs/changelog#rel-hub-2.41.1</link>
+      <description>This release reduces background disk I/O during active sessions and long-running background commands, and includes 2 fixes.</description>
+      <guid isPermaLink="false">antigravity-changelog-rel-hub-2.41.1</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Hub 2.40.1: Reduces excessive background disk writes.</title>
       <link>https://antigravity.google/docs/changelog#rel-hub-2.40.1</link>
