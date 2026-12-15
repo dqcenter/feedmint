@@ -1,11 +1,7 @@
 """Custom parser for the Google Antigravity blog ("news"), via the homepage.
 
-The /blog index itself does not render its post list in headless Chromium —
-no embedded data, no XHR carrying posts, and the sitemap lists only one post
-(it appears to be gated by anti-bot or a component that never hydrates headless).
-
-The homepage, however, reliably renders a curated slider of the blog posts with
-clean per-card markup:
+The homepage is server-rendered and carries a curated slider of the blog posts
+with clean per-card markup:
 
     a[href^="/blog/"]
         p.item-title                -> title
@@ -18,8 +14,8 @@ whole blog. We therefore scrape the homepage (the source `url`) and read those
 cards. The /blog/<slug> links are real permalinks, so the default permalink guid
 is fine — no opaque guid needed here.
 
-If the homepage ever stops rendering the slider, `wait_for` times out and the
-build yields zero items, which fails the run loudly and keeps the last good feed.
+If the homepage ever drops the slider, the build yields zero items, which fails
+the run loudly and keeps the last good feed.
 """
 
 from __future__ import annotations
