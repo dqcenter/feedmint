@@ -7,7 +7,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>feedmint</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 12:02:57 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:02:57 +0000</lastBuildDate>
+    <item>
+      <title>Meta jumps back to the frontier with new image &amp; video models</title>
+      <link>https://www.superhuman.ai/p/meta-jumps-back-to-the-frontier-with-new-image-video-models</link>
+      <description>ALSO: How to create multiple ad variations from one video with OpenArt</description>
+      <guid isPermaLink="true">https://www.superhuman.ai/p/meta-jumps-back-to-the-frontier-with-new-image-video-models</guid>
+      <pubDate>Thu, 17 Dec 2026 12:02:57 +0000</pubDate>
+    </item>
     <item>
       <title>The godmother of AI voices support for open AI</title>
       <link>https://www.superhuman.ai/p/the-godmother-of-ai-voices-support-for-open-ai</link>
@@ -70,13 +77,6 @@
       <description>ALSO: How to create landing pages with Gemini 4 Neon</description>
       <guid isPermaLink="true">https://www.superhuman.ai/p/spacexsi-debuts-grok-university-with-21-total-resources</guid>
       <pubDate>Tue, 08 Dec 2026 12:02:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ex-Anthropic engineer's design tool goes viral</title>
-      <link>https://www.superhuman.ai/p/ex-anthropic-engineer-s-design-tool-goes-viral</link>
-      <description>ALSO: How to measure your brand’s AI search visibility</description>
-      <guid isPermaLink="true">https://www.superhuman.ai/p/ex-anthropic-engineer-s-design-tool-goes-viral</guid>
-      <pubDate>Mon, 07 Dec 2026 12:02:57 +0000</pubDate>
     </item>
   </channel>
 </rss>

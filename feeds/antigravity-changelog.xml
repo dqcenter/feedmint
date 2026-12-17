@@ -16,6 +16,13 @@
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Hub 2.41.2: Fixes an issue that could cause unexpected sign-outs</title>
+      <link>https://antigravity.google/docs/changelog#rel-hub-2.41.2</link>
+      <description>Antigravity App 2.41.2 fixes an issue that could unexpectedly sign users out of active sessions.</description>
+      <guid isPermaLink="false">antigravity-changelog-rel-hub-2.41.2</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Hub 2.40.1: Reduces excessive background disk writes.</title>
       <link>https://antigravity.google/docs/changelog#rel-hub-2.40.1</link>
       <description>This releases reduces background disk I/O during active sessions and long-running background commands.</description>
