@@ -7,7 +7,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>feedmint</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 12:02:57 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:02:57 +0000</lastBuildDate>
+    <item>
+      <title>Claude uncovers tens of thousands of potential scientific discoveries</title>
+      <link>https://www.superhuman.ai/p/claude-uncovers-tens-of-thousands-of-potential-scientific-discoveries</link>
+      <description>ALSO: How to build and deploy a job application tracking app with Grok Bot</description>
+      <guid isPermaLink="true">https://www.superhuman.ai/p/claude-uncovers-tens-of-thousands-of-potential-scientific-discoveries</guid>
+      <pubDate>Fri, 18 Dec 2026 12:02:57 +0000</pubDate>
+    </item>
     <item>
       <title>Meta jumps back to the frontier with new image &amp; video models</title>
       <link>https://www.superhuman.ai/p/meta-jumps-back-to-the-frontier-with-new-image-video-models</link>
@@ -70,13 +77,6 @@
       <description>ALSO: How to reconcile your bank account from inside a Claude chat</description>
       <guid isPermaLink="true">https://www.superhuman.ai/p/google-unveils-nano-banana-3-plus-a-dire-warning-from-microsoft</guid>
       <pubDate>Wed, 09 Dec 2026 12:02:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>SpaceXSI debuts Grok University with 21 total resources</title>
-      <link>https://www.superhuman.ai/p/spacexsi-debuts-grok-university-with-21-total-resources</link>
-      <description>ALSO: How to create landing pages with Gemini 4 Neon</description>
-      <guid isPermaLink="true">https://www.superhuman.ai/p/spacexsi-debuts-grok-university-with-21-total-resources</guid>
-      <pubDate>Tue, 08 Dec 2026 12:02:57 +0000</pubDate>
     </item>
   </channel>
 </rss>
