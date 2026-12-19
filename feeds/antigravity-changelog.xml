@@ -7,7 +7,21 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>feedmint</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Model launch: Gemini Helium</title>
+      <link>https://antigravity.google/blog/gemini-helium-in-google-antigravity</link>
+      <description>Gemini Helium is now available across all plans, including Gemini for business accounts, with four thinking levels (Low, Medium, High default, and Extra), faster focused execution, upgraded parallel subagent performance, and Orchestrator executor support.</description>
+      <guid isPermaLink="false">antigravity-changelog-models-gemini-helium</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Hub 2.41.3: Restores inline HTML and artifact previews in the desktop app</title>
+      <link>https://antigravity.google/docs/changelog#rel-hub-2.41.3</link>
+      <description>Restores inline HTML and artifact previews in the Antigravity desktop app.</description>
+      <guid isPermaLink="false">antigravity-changelog-rel-hub-2.41.3</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Hub 2.42.0: Sectioned settings, browser picker Add to Chat, and image pinch zoom</title>
       <link>https://antigravity.google/docs/changelog#rel-hub-2.42.0</link>

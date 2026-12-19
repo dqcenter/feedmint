@@ -7,7 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>feedmint</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Gemini Helium in Google Antigravity</title>
+      <link>https://antigravity.google/blog/gemini-helium-in-google-antigravity/</link>
+      <guid isPermaLink="true">https://antigravity.google/blog/gemini-helium-in-google-antigravity/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Introducing Agent View in Antigravity CLI</title>
       <link>https://antigravity.google/blog/agent-view-in-antigravity-cli/</link>
@@ -55,12 +61,6 @@
       <link>https://antigravity.google/blog/leveling-up-game-development-for-a-good-cause/</link>
       <guid isPermaLink="true">https://antigravity.google/blog/leveling-up-game-development-for-a-good-cause/</guid>
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Expanding the Antigravity plugin ecosystem</title>
-      <link>https://antigravity.google/blog/plugin-ecosystem-momentum/</link>
-      <guid isPermaLink="true">https://antigravity.google/blog/plugin-ecosystem-momentum/</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
