@@ -7,7 +7,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>feedmint</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Hub 2.43.0: Enhanced file viewer, custom themes, and Remote Agents on all personal plans</title>
+      <link>https://antigravity.google/docs/changelog#rel-hub-2.43.0</link>
+      <description>This release adds an enhanced file viewer, custom theme plugins with/theme, plugin sync between the desktop app and Remote Agents, and Remote Agents access on all personal Google Account plans. It also starts rolling out workspace trust, internationalization, adds new Marketplace plugins, and includes 15 improvements and 4 fixes.</description>
+      <guid isPermaLink="false">antigravity-changelog-rel-hub-2.43.0</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Model launch: Gemini Helium</title>
       <link>https://antigravity.google/blog/gemini-helium-in-google-antigravity</link>
