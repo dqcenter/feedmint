@@ -7,7 +7,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>feedmint</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Hub 2.43.1: Restores the Language setting in Appearance for returning signed-in users.</title>
+      <link>https://antigravity.google/docs/changelog#rel-hub-2.43.1</link>
+      <description>This release fixes an issue where returning signed-in users could miss the Language menu under Settings &gt; Appearance until signing out and back in.</description>
+      <guid isPermaLink="false">antigravity-changelog-rel-hub-2.43.1</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Hub 2.43.0: Enhanced file viewer, custom themes, and Remote Agents on all personal plans</title>
       <link>https://antigravity.google/docs/changelog#rel-hub-2.43.0</link>
