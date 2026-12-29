@@ -16,6 +16,27 @@
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Xcode 1.6.2: Parallel tool execution, multimodal file reading, non-interactive subagents, and session, permission, and authentication fixes.</title>
+      <link>https://antigravity.google/docs/changelog#rel-xcode-1.6.2</link>
+      <description>Introduces parallel tool execution, multimodal file reading, non-interactive subagent execution, and broad reliability fixes across session authentication, tool calls, and permission handling.</description>
+      <guid isPermaLink="false">antigravity-changelog-rel-xcode-1.6.2</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Zed 1.6.2: Parallel tool execution, multimodal file reading, non-interactive subagents, and session, permission, and authentication fixes.</title>
+      <link>https://antigravity.google/docs/changelog#rel-zed-1.6.2</link>
+      <description>Introduces parallel tool execution, multimodal file reading, non-interactive subagent execution, and broad reliability fixes across session authentication, tool calls, and permission handling.</description>
+      <guid isPermaLink="false">antigravity-changelog-rel-zed-1.6.2</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>JetBrains 1.6.2: Parallel tool execution, multimodal file reading, non-interactive subagents, and session, permission, and authentication fixes.</title>
+      <link>https://antigravity.google/docs/changelog#rel-jetbrains-1.6.2</link>
+      <description>Introduces parallel tool execution, multimodal file reading, non-interactive subagent execution, and broad reliability fixes across session authentication, tool calls, and permission handling.</description>
+      <guid isPermaLink="false">antigravity-changelog-rel-jetbrains-1.6.2</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Hub 2.43.0: Enhanced file viewer, custom themes, and Remote Agents on all personal plans</title>
       <link>https://antigravity.google/docs/changelog#rel-hub-2.43.0</link>
       <description>This release adds an enhanced file viewer, custom theme plugins with/theme, plugin sync between the desktop app and Remote Agents, and Remote Agents access on all personal Google Account plans. It also starts rolling out workspace trust, internationalization, adds new Marketplace plugins, and includes 15 improvements and 4 fixes.</description>
