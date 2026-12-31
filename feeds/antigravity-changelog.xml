@@ -7,13 +7,48 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>feedmint</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>CLI 1.6.7: Conversation cleanup filters, safer tool approvals, updated shortcuts, and bug fixes</title>
+      <link>https://antigravity.google/docs/changelog#rel-cli-1.6.7</link>
+      <description>Antigravity CLI 1.6.7 adds new filtering and safety defaults for conversation cleanup, refines swarm quota handling and model ordering, introduces escaped control-character rendering in tool approvals alongside standardized lowercase shortcut hints, improves content safety error messages and deletion performance, and delivers extensive fixes across Vim mode, Agent View, worktree cleanup, Auto mode permissions, Windows input handling, and remote sessions.</description>
+      <guid isPermaLink="false">antigravity-changelog-rel-cli-1.6.7</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>CLI 1.6.6: Faster startup, Remote Control WebRTC improvements, refined notifications, and CLI fixes.</title>
+      <link>https://antigravity.google/docs/changelog#rel-cli-1.6.6</link>
+      <description>Antigravity CLI 1.6.6 improves interactive startup speed, Remote Control responsiveness over WebRTC, terminal notification timing, and location-ineligibility error handling, alongside extensive fixes across workspace symlinks, citations, Vim mode, voice dictation, plugins, session resumption, headless execution, and terminal rendering.</description>
+      <guid isPermaLink="false">antigravity-changelog-rel-cli-1.6.6</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>CLI 1.6.5: Faster streaming and /resume, model quota bucket metadata, and broad auth and remote fixes</title>
+      <link>https://antigravity.google/docs/changelog#rel-cli-1.6.5</link>
+      <description>Antigravity CLI 1.6.5 adds model quota bucket metadata for custom status lines, improves headless streaming and /resume performance for large histories, relaxes /swarm placeholder mentions, and resolves a wide range of issues across Gemini API sessions, MCP servers, authentication, terminal input, headless commands, and remote agent and Remote Control reliability.</description>
+      <guid isPermaLink="false">antigravity-changelog-rel-cli-1.6.5</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>CLI 1.6.4: Terminal title settings, headless session controls, prompt mouse support, and bug fixes</title>
+      <link>https://antigravity.google/docs/changelog#rel-cli-1.6.4</link>
+      <description>Antigravity CLI 1.6.4 adds built-in terminal title configuration, headless session visibility controls, and mouse click support for full-screen prompts, alongside Remote Control model syncing, MCP and plugin security hardening, expanded plugin validation, and extensive fixes across Vim mode, terminal rendering, MCP tools, and Git worktrees.</description>
+      <guid isPermaLink="false">antigravity-changelog-rel-cli-1.6.4</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Hub 2.43.1: Restores the Language setting in Appearance for returning signed-in users.</title>
       <link>https://antigravity.google/docs/changelog#rel-hub-2.43.1</link>
       <description>This release fixes an issue where returning signed-in users could miss the Language menu under Settings &gt; Appearance until signing out and back in.</description>
       <guid isPermaLink="false">antigravity-changelog-rel-hub-2.43.1</guid>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>CLI 1.6.3: Remote /diff support, improved conversation titles and errors, and TUI and Windows fixes</title>
+      <link>https://antigravity.google/docs/changelog#rel-cli-1.6.3</link>
+      <description>Antigravity CLI 1.6.3 adds /diff and remote VCS status support for --remote-agent sessions, improves automatic conversation titles, error messages, and Agent View digests, and resolves numerous permission, TUI, MCP, plugin, Git worktree, and Windows stability issues.</description>
+      <guid isPermaLink="false">antigravity-changelog-rel-cli-1.6.3</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Xcode 1.6.2: Parallel tool execution, multimodal file reading, non-interactive subagents, and session, permission, and authentication fixes.</title>
@@ -37,6 +72,13 @@
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>CLI 1.6.2: Remote rewind, parallel tool execution, plugin hook reviews, and broad CLI stability fixes</title>
+      <link>https://antigravity.google/docs/changelog#rel-cli-1.6.2</link>
+      <description>Antigravity CLI 1.6.2 adds rewind support for remote-agent sessions, parallel tool call execution, plugin hook security reviews, expanded subagent model selection, and higher media limits alongside extensive security, MCP, Windows, and Web UI fixes.</description>
+      <guid isPermaLink="false">antigravity-changelog-rel-cli-1.6.2</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Hub 2.43.0: Enhanced file viewer, custom themes, and Remote Agents on all personal plans</title>
       <link>https://antigravity.google/docs/changelog#rel-hub-2.43.0</link>
       <description>This release adds an enhanced file viewer, custom theme plugins with/theme, plugin sync between the desktop app and Remote Agents, and Remote Agents access on all personal Google Account plans. It also starts rolling out workspace trust, internationalization, adds new Marketplace plugins, and includes 15 improvements and 4 fixes.</description>
@@ -44,11 +86,25 @@
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>CLI 1.6.1: Agent Plugins 1.1.0, media-only prompts, multimodal read_file, security, and auth fixes</title>
+      <link>https://antigravity.google/docs/changelog#rel-cli-1.6.1</link>
+      <description>Antigravity CLI 1.6.1 adds Agent Plugins 1.1.0 with portable hooks, media-only prompts, multimodal read_file support, and in-CLI plan upgrades alongside broad security hardening, terminal and performance improvements, and fixes for OAuth token refresh, MCP sessions, Windows TLS proxying, and CLI stability.</description>
+      <guid isPermaLink="false">antigravity-changelog-rel-cli-1.6.1</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Model launch: Gemini Helium</title>
       <link>https://antigravity.google/blog/gemini-helium-in-google-antigravity</link>
       <description>Gemini Helium is now available across all plans, including Gemini for business accounts, with four thinking levels (Low, Medium, High default, and Extra), faster focused execution, upgraded parallel subagent performance, and Orchestrator executor support.</description>
       <guid isPermaLink="false">antigravity-changelog-models-gemini-helium</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>CLI 1.6.0: Agent View, shared local CLI server, Web UI hub, custom themes, and reliability fixes</title>
+      <link>https://antigravity.google/docs/changelog#rel-cli-1.6.0</link>
+      <description>Antigravity CLI 1.6.0 introduces Agent View, a shared local CLI server for detachable background sessions, local Web UI hosting via --hub, and user-defined custom themes, alongside broad security, performance, voice dictation, cloud conversation, and swarm reliability improvements and fixes.</description>
+      <guid isPermaLink="false">antigravity-changelog-rel-cli-1.6.0</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Hub 2.41.3: Restores inline HTML and artifact previews in the desktop app</title>
@@ -63,6 +119,20 @@
       <description>This release adds sectioned settings organized into Preferences, Agent, and System, Add to Chat context from the built-in browser picker, trackpad pinch zoom on images, interactive in-chat automation cards, and sixteen new partner plugins in the Marketplace. It also improves Review Changes and conversation switching speed, hardens browser safety and enterprise permission policies, and includes 17 improvements and 21 fixes.</description>
       <guid isPermaLink="false">antigravity-changelog-rel-hub-2.42.0</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>CLI 1.5.32: MDM admin governance, WebRTC resilience, media handling upgrades, and stability fixes</title>
+      <link>https://antigravity.google/docs/changelog#rel-cli-1.5.32</link>
+      <description>Antigravity CLI 1.5.32 adds MDM-deployed admin governance controls, improves Remote Control WebRTC resilience, media attachment handling, and permission security, and resolves dozens of issues across terminal UX, workspace handling, Remote Control, ADC authentication, and MCP integrations.</description>
+      <guid isPermaLink="false">antigravity-changelog-rel-cli-1.5.32</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>CLI 1.5.31: ACP /usage, default reasoning effort, security hardening, and Remote Control fixes</title>
+      <link>https://antigravity.google/docs/changelog#rel-cli-1.5.31</link>
+      <description>Antigravity CLI 1.5.31 adds /usage support to agy acp, honors per-family default reasoning effort during model selection, enhances multimodal handling, subagent memory efficiency, and tool permission and terminal security, and resolves issues across MCP lifecycle management, plugins, remote-agent sessions, and Remote Control.</description>
+      <guid isPermaLink="false">antigravity-changelog-rel-cli-1.5.31</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Hub 2.41.1: Manual plan refresh, Overview browser launcher, and new partner plugins</title>
